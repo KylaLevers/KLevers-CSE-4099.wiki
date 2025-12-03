@@ -13,4 +13,4 @@ This branch contains data visualizations of student responses to scenario questi
 This branch houses the Python scripts that contain the logistic regression model. 
 
 ## Sample_Code_From_Matt Branch
-This branch has sample coding examples from Matt Lamoureux, the independent study advisor.
+This branch has sample coding examples from Dr. Matthew Lamoureux, the independent study advisor.
