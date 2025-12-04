@@ -1,0 +1,8 @@
+# Ethical Ramifications of Race-Related Variable(s)
+The initial goal for this project was to examine the impact that certain demographic categories such as gender identities and racial/ethnic identities can influence student responses to scenarios from the E-SPIN SJI. However, working with these categories presented several challenges from both a data analytics and societal perspective.
+
+From an analytical standpoint, the racial/ethnic data was difficult to model meaningfully because participants could select multiple identities. This created a wide variety of combinations, making it hard to group students in a way that produced interpretable patterns. Gender was more manageable; although the survey allowed respondents to select multiple identities, all students in the dataset chose only one, which made it easier to organize and analyze those responses.
+
+Representing Hispanic/Latino/a/e students was challenging because people have various personal and cultural reasons for choosing their racial/ethnic identities. Given the sensitive nature of this category, it was best to avoid using racial/ethnicity identity as a predictor for the machine learning models. Doing so reduced the risk of producing misleading or socially harmful interpretations.
+
+From a societal perspective, there were a few things that needed to be considered if gender and racial/ethnicity identities were to be used. Given the current sociopolitical climate, and in order to maintain ethical and responsible use of the data, neurodivergence classification was used instead of racial/ethnic identities. This category can help guide constructive discussions and inform efforts to better support students without the ethical risks associated with oversimplifying racial and ethnic identities.
